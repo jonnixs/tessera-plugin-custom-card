@@ -253,7 +253,8 @@ und bei einem Balken oder Ring sein kleinster und größter Wert. Felder am Ende
   Kästchen, die Schrift bleibt in den Farben des Looks. Die Option **Werte in ihrer Farbe** der Kachel färbt auch die
   Zahlen. `green` gut, `yellow` und `orange` mäßig, `red` schlecht und `blue` die Akzentfarbe sind Tesseras eigene
   Farben, hell und dunkel gut lesbar.
-- **Icon**: ein Name aus der Icon-Auswahl des Editors, mit oder ohne `mdi:`.
+- **Icon**: ein Name aus der Icon-Auswahl des Editors oder ein anderes Icon, das jeder Bildschirm mitbringt (die Liste
+  steht in `components/custom_card/icons.h`), mit oder ohne `mdi:`.
 - **Kästchen**: Ein Icon-Feld, das mit `#` beginnt, zeigt den Text danach in einem Kästchen in der Farbe des Teils (ohne
   Farbe in der Akzentfarbe), etwa die Nummer einer Linie: `row|4|min|Hauptbahnhof|blue|#16`. Höchstens 8 Zeichen.
 

@@ -154,7 +154,9 @@ static uint32_t icon_of(std::string name) {
   const IconName *first = std::begin(ICON_NAMES), *last = std::end(ICON_NAMES);
   const IconName *at = std::lower_bound(first, last, name.c_str(),
                                         [](const IconName &icon, const char *key) { return strcmp(icon.name, key) < 0; });
-  return at != last && name == at->name ? at->codepoint : 0;
+  if (at == last || name != at->name) return 0;
+  // The set grows with Tessera, so an older firmware's font may lack a newer name.
+  return ui::covers(ui::icon(at->codepoint), Font::ICON_SMALL) ? at->codepoint : 0;
 }
 
 // "21.4", "21,4" or " 820 " as a number; false for words (unknown, unavailable).

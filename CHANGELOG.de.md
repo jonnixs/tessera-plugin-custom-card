@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.10.0 - 2026-12-30
+- Das Icon eines Teils kann jedes der 367 Icons sein, die jeder Bildschirm mitbringt, etwa `wifi`, `star` oder `robot`,
+  nicht mehr nur die aus der Icon-Auswahl des Editors. Ein Icon, das ein älteres Tessera noch nicht hat, zählt als keines.
+
 ## 0.9.1 - 2026-11-22
 - Der Inspector sagt es bei Wert 1: Für eine Karte ohne Template bleibt Entität leer. Ihre Liste bietet nur
   Template-Sensoren an, ohne einen bleibt sie also leer, und das sah aus wie eine Liste, die nicht aufgeht (#8).

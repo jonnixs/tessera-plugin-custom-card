@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.0 - 2026-12-30
+- An element's icon can be any of the 367 icons every screen carries, such as `wifi`, `star` or `robot`, no longer only
+  those of the editor's icon picker. An icon that an older Tessera does not have yet counts as no icon.
+
 ## 0.9.1 - 2026-11-22
 - The inspector says it at Value 1: leave Entity empty for a card without a template. Its list offers only template
   sensors, so without one it stays empty, which looked like a list that does not open (#8).

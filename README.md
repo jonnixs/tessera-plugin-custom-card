@@ -246,7 +246,8 @@ a ring its lowest and highest value. Fields at the end may be left out; a field 
   stay in the look's own colours. The tile's option **Values in their colour** paints the numbers too. `green` good,
   `yellow` and `orange` moderate, `red` bad and `blue` the accent are Tessera's own colours, readable in light and
   dark.
-- **Icon**: a name from the editor's icon picker, with or without `mdi:`.
+- **Icon**: a name from the editor's icon picker, or any other icon every screen carries (the list is
+  `components/custom_card/icons.h`), with or without `mdi:`.
 - **Badge**: an icon field that starts with `#` shows the words after it in a box of the part's colour (the accent
   without one), such as a line's number: `row|4|min|Main station|blue|#16`. At most 8 characters.
 
