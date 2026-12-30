@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.10.1 - 2026-12-30
+- Das Plugin nennt den Flash-Speicher, den es mit der größeren Icon-Liste aus 0.10.0 braucht: etwa 17 KB, nicht 12.
+  Sonst ändert sich nichts.
+
 ## 0.10.0 - 2026-12-30
 - Das Icon eines Teils kann jedes der 367 Icons sein, die jeder Bildschirm mitbringt, etwa `wifi`, `star` oder `robot`,
   nicht mehr nur die aus der Icon-Auswahl des Editors. Ein Icon, das ein älteres Tessera noch nicht hat, zählt als keines.

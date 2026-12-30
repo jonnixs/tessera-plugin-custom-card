@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.10.1 - 2026-12-30
+- The plugin names the flash it takes with the larger icon list of 0.10.0: about 17 KB, not 12. Nothing else changes.
+
 ## 0.10.0 - 2026-12-30
 - An element's icon can be any of the 367 icons every screen carries, such as `wifi`, `star` or `robot`, no longer only
   those of the editor's icon picker. An icon that an older Tessera does not have yet counts as no icon.
