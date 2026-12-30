@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.10.2 - 2026-12-30
+- Diese Fassung des Plugins, ein Fork des Plugins von StofLE, nennt jonnixs als Betreuer, damit sich die beiden
+  unterscheiden lassen. Auf dem Bildschirm ändert sich nichts.
+
 ## 0.10.1 - 2026-12-30
 - Das Plugin nennt den Flash-Speicher, den es mit der größeren Icon-Liste aus 0.10.0 braucht: etwa 17 KB, nicht 12.
   Sonst ändert sich nichts.

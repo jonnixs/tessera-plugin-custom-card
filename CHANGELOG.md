@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.2 - 2026-12-30
+- This version of the plugin, a fork of StofLE's, names jonnixs as its maintainer, so the two can be told apart.
+  Nothing changes on the screen.
+
 ## 0.10.1 - 2026-12-30
 - The plugin names the flash it takes with the larger icon list of 0.10.0: about 17 KB, not 12. Nothing else changes.
 
